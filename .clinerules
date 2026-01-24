@@ -1,0 +1,8 @@
+- App: Indian Stock Research & Due Diligence Assistant with 3 tabs: Research, Tip Checker, IPO Document.
+- Stack: FastAPI backend, LangGraph for agent workflows, Pydantic for strict structured LLM outputs, Tavily for web search, Google Gemini (gemini-2.5-flash) for LLM & vision, ChromaDB + pypdf for IPO PDF RAG, yfinance for real NSE/BSE ticker quotes, and React + Vite + Tailwind CSS v3 for frontend.
+- Compliance: Never give buy/sell/hold recommendations or target prices of our own.
+- Grounding: Every claim must include a verified source URL or PDF page number. Never invent data or prices.
+- Deterministic Math: All financial scoring, ratios, and verdict thresholds must be computed in Python, never by the LLM.
+- Security: Store API keys only in backend/.env. Never hardcode or log keys.
+- Design System: Deep obsidian background (#0a0a0c), dark surface cards (#121216) with subtle borders (#232329), metallic gold accent (#d4af37), italic serif accent headings (Playfair Display), monospace tickers/inputs (JetBrains Mono), and emerald (#10b981) / coral (#ef4444) indicators.
+- Execution Discipline: Do ONLY the step I ask, verify syntax/imports/build, and stop immediately. Do not create a /health endpoint.

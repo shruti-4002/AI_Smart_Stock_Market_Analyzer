@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-dotenv
+pydantic
+langgraph
+langchain-core
+langchain-google-genai
+tavily-python
+yfinance
+chromadb
+pypdf
+python-multipart

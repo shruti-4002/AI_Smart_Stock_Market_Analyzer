@@ -16,7 +16,7 @@ export default function ResearchTab() {
     setResult(null)
 
     try {
-      const res = await fetch('http://localhost:8000/research', {
+      const res = await fetch((import.meta.env.VITE_API_URL || 'http://localhost:8000') + '/research', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ query: q })

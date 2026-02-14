@@ -12,7 +12,7 @@ export default function TickerBar() {
   ])
 
   useEffect(() => {
-    fetch('http://localhost:8000/ticker')
+    fetch((import.meta.env.VITE_API_URL || 'http://localhost:8000') + '/ticker')
       .then(res => res.json())
       .then(data => {
         if (data && data.tickers && data.tickers.length > 0) {

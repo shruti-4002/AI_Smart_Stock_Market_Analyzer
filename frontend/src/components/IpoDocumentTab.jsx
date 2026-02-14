@@ -55,7 +55,7 @@ export default function TipCheckerTab() {
     formData.append('file', file)
 
     try {
-      const res = await fetch('http://localhost:8000/tip-check/extract', {
+      const res = await fetch((import.meta.env.VITE_API_URL || 'http://localhost:8000') + '/tip-check/extract', {
         method: 'POST',
         body: formData
       })
@@ -311,7 +311,7 @@ export default function TipCheckerTab() {
                   setVerifying(true)
                   setError(null)
                   try {
-                    const res = await fetch('http://localhost:8000/tip-check/verify', {
+                    const res = await fetch((import.meta.env.VITE_API_URL || 'http://localhost:8000') + '/tip-check/verify', {
                       method: 'POST',
                       headers: { 'Content-Type': 'application/json' },
                       body: JSON.stringify({
